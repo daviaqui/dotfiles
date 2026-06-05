@@ -36,7 +36,7 @@ window#waybar {
 }
 
 #workspaces button.active {
-  color: #f4c542;
+  color: #70da33;
   background: transparent;
   border: none;
 }
@@ -74,7 +74,7 @@ window#waybar {
 #temperature:hover,
 #memory:hover,
 #network:hover {
-  color: #f4c542;
+  color: #70da33;
 }
 
 #temperature.critical {

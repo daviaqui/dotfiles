@@ -22,9 +22,20 @@
   "margin-bottom": 1,
 
   // Choose the order of the modules
-  "modules-left": ["hyprland/workspaces","hyprland/window"],
-  "modules-center": ["clock"],
-  "modules-right": ["tray","battery","pulseaudio","network","group/group-power"],
+  "modules-left": [
+    "hyprland/workspaces",
+    "hyprland/window"
+  ],
+  "modules-center": [
+    "clock"
+  ],
+  "modules-right": [
+    "tray",
+    "battery",
+    "pulseaudio",
+    "network",
+    "group/group-power"
+  ],
 
   "hyprland/window": {
     "separate-outputs": true,
@@ -90,10 +101,12 @@
   },
 
   "network": {
+    "interval": 60,
     "format-wifi": " ",
-    "format-ethernet": "󰈀 wired",
-    "format-disconnected": "󰤭  offline",
-    "tooltip-format": "{essid}\n{ifname}\n{ipaddr}"
+    "format-ethernet": " ",
+    "format-disconnected": " disconnected",
+    "tooltip-format-ethernet": "{ifname}",
+    "tooltip-format-wifi": "{essid}"
   },
 
   "group/group-power": {
